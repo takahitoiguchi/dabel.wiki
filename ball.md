@@ -1,2 +1,2 @@
-2017年６月から2018年6月まで運営された声のソーシャルネットワークアプリ [ball](https://thebridge.jp/2017/04/dokidoki-turns-baby-into-ball)
+2017年６月から2018年6月まで運営された声のソーシャルネットワークアプリ。ツイッターのような非同期のショートボイスメッセージをグループで共有できる。グループは公開非公開を選ぶことができる。 [ball](https://thebridge.jp/2017/04/dokidoki-turns-baby-into-ball)
 
