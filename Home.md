@@ -7,6 +7,7 @@ Welcome to the dabel wiki!<br>
 [ダベルバース](https://github.com/takahitoiguchi/dabel/wiki/ダベルバース)<br>
 [ダベルスタジオ](https://github.com/takahitoiguchi/dabel/wiki/ダベルスタジオ)<br>
 [ダベルプロトコル](https://github.com/takahitoiguchi/dabel/wiki/ダベルプロトコル)<br>
+[ダベルガバメント](https://github.com/takahitoiguchi/dabel/wiki/ダベルガバメント)<br>
 [ダベルOS](https://github.com/takahitoiguchi/dabel/wiki/ダベルOS)<br>
 [ダベル語](https://github.com/takahitoiguchi/dabel/wiki/ダベル語)<br>
 [ダベルデバイス](https://github.com/takahitoiguchi/dabel/wiki/ダベルデバイス)<br>
