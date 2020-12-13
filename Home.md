@@ -9,6 +9,7 @@ Welcome to the dabel wiki!<br>
 [ダベルプロトコル](https://github.com/takahitoiguchi/dabel/wiki/ダベルプロトコル)<br>
 [ダベルOS](https://github.com/takahitoiguchi/dabel/wiki/ダベルOS)<br>
 [ダベル語](https://github.com/takahitoiguchi/dabel/wiki/ダベル語)<br>
+[ダベルデバイス](https://github.com/takahitoiguchi/dabel/wiki/ダベルデバイス)<br>
 [セカイデンワ](https://github.com/takahitoiguchi/dabel/wiki/セカイデンワ)<br>
 [テレパシー](https://github.com/takahitoiguchi/dabel/wiki/テレパシー)<br>
 [モノリス](https://github.com/takahitoiguchi/dabel/wiki/モノリス)<br>
