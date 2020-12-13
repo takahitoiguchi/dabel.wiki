@@ -5,7 +5,7 @@ Welcome to the dabel wiki!<br>
 
 <b>注目の記事：</b><br>
 [ダベルバース](https://github.com/takahitoiguchi/dabel/wiki/ダベルバース)<br>
-[ダベリズムプロトコル](https://github.com/takahitoiguchi/dabel/wiki/ダベリズムプロトコル)<br>
+[ダベルプロトコル](https://github.com/takahitoiguchi/dabel/wiki/ダベルプロトコル)<br>
 [ダベルOS](https://github.com/takahitoiguchi/dabel/wiki/ダベルOS)<br>
 [ダベル語](https://github.com/takahitoiguchi/dabel/wiki/ダベル語)<br>
 [テレパシー](https://github.com/takahitoiguchi/dabel/wiki/テレパシー)<br>
