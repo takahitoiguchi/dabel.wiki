@@ -14,3 +14,4 @@ Welcome to the dabel wiki!<br>
 [セカイデンワ](https://github.com/takahitoiguchi/dabel/wiki/セカイデンワ)<br>
 [テレパシー](https://github.com/takahitoiguchi/dabel/wiki/テレパシー)<br>
 [モノリス](https://github.com/takahitoiguchi/dabel/wiki/モノリス)<br>
+[ワコワコ](https://github.com/takahitoiguchi/dabel/wiki/ワコワコ)<br>
