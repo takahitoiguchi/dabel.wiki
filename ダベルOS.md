@@ -2,4 +2,4 @@
 
 [ダベルバース](https://github.com/takahitoiguchi/dabel/wiki/ダベルバース)<br>
 [ダベルプロトコル](https://github.com/takahitoiguchi/dabel/wiki/ダベルプロトコル)<br>
-[ダベルバコード](https://github.com/takahitoiguchi/dabel/wiki/ダベルコード)<br>
+[ダベルコード](https://github.com/takahitoiguchi/dabel/wiki/ダベルコード)<br>
