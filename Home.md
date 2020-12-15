@@ -1,5 +1,5 @@
 Welcome to the dabel wiki!<br>
-[ダベル](https://github.com/takahitoiguchi/dabel/wiki/Dabel)は世界中誰もがいつでもどこでも誰とでも快適に安心安全に喋れるインフラストラクチャー。そもそも[知らない人と話せるのか？](https://github.com/takahitoiguchi/dabel/wiki/知らない人と話せるのか？課題)の課題感が2018年時点の開発動機として存在していた。<br>
+[ダベル](https://github.com/takahitoiguchi/dabel/wiki/Dabel)は世界中誰もがいつでもどこでも誰とでも快適に安心安全に喋れるインフラストラクチャー。そもそも[知らない人と話せるのか？](https://github.com/takahitoiguchi/dabel/wiki/知らない人と話せるのか？課題)の課題感が2018年9月時点の開発動機として存在していた。<br>
 ダベルは米国カリフォルニア本拠のDOKI DOKI社が開発と運営を行っており、2020 12月時点ではiOSアプリとして提供されている。<br>
 このWikiではダベル[2030年構想](https://github.com/takahitoiguchi/dabel/wiki/2030年構想)、つまり2030年の世界構想をダベルの進化を通じて考えるという目論見で作成している。<br>
 
