@@ -5,6 +5,7 @@ Welcome to the dabel wiki!<br>
 
 <b>注目の記事：</b><br>
 [ラウンジ](https://github.com/takahitoiguchi/dabel/wiki/ラウンジ)<br>
+[ダベルカフェ](https://github.com/takahitoiguchi/dabel/wiki/ダベルカフェ)<br>
 [オープントーク](https://github.com/takahitoiguchi/dabel/wiki/Open-Talk)<br>
 [ダベルバース](https://github.com/takahitoiguchi/dabel/wiki/ダベルバース)<br>
 [ダベルスタジオ](https://github.com/takahitoiguchi/dabel/wiki/ダベルスタジオ)<br>
