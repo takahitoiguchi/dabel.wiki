@@ -19,3 +19,4 @@ Welcome to the dabel wiki!<br>
 [テレパシー](https://github.com/takahitoiguchi/dabel/wiki/テレパシー)<br>
 [モノリス](https://github.com/takahitoiguchi/dabel/wiki/モノリス)<br>
 [ワコワコ](https://github.com/takahitoiguchi/dabel/wiki/ワコワコ)<br>
+[知らない人と仲良くなる課題](https://github.com/takahitoiguchi/dabel/wiki/知らない人と仲良くなる課題)<br>
