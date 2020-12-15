@@ -2,4 +2,5 @@
 
 [Lounge](https://github.com/takahitoiguchi/dabel/wiki/ラウンジ)<br>
 [Invite](https://github.com/takahitoiguchi/dabel/wiki/Invite)<br>
-[Want to talk](https://github.com/takahitoiguchi/dabel/wiki/Want-to-talk)
+[Want to talk](https://github.com/takahitoiguchi/dabel/wiki/Want-to-talk)<br>
+[Dabel Score](https://github.com/takahitoiguchi/dabel/wiki/ダベルスコア)
