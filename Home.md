@@ -5,7 +5,7 @@ Welcome to the dabel wiki!<br>
 このWikiではダベル[2030年構想](https://github.com/takahitoiguchi/dabel/wiki/2030年構想)、つまり2030年の世界構想をダベルの進化を通じて考えるという目論見で作成している。<br>
 
 <b>注目の記事：</b><br>
-[ダベル-2.0](https://github.com/takahitoiguchi/dabel/wiki/ダベル-2.0)<br>
+[ダベル 2.0](https://github.com/takahitoiguchi/dabel/wiki/ダベル-2.0)<br>
 [ラウンジ](https://github.com/takahitoiguchi/dabel/wiki/ラウンジ)<br>
 [ダベルカフェ](https://github.com/takahitoiguchi/dabel/wiki/ダベルカフェ)<br>
 [オープントーク](https://github.com/takahitoiguchi/dabel/wiki/Open-Talk)<br>
